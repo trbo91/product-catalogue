@@ -7,5 +7,3 @@ def add_product(name, price):
 
 for p in products:
     print(p["name"], p["price"])
-
-    add_product("Hat", -5)
